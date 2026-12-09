@@ -3,8 +3,138 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="0; url=privacy/">
-<title>Two Dice</title>
+<title>Two Dice: 3D Dice Roller for Android, with rules for dice games</title>
+<meta name="description" content="A simple 3D dice roller for board games: tap or shake to roll 1 to 5 realistic dice, hold dice between rolls, and quick rules for Pig, Mia, Beat That, Ship, Captain and Crew and poker dice. No ads, no permissions.">
+<link rel="canonical" href="https://zstars.github.io/two-dice-site/">
+<link rel="alternate" hreflang="en" href="https://zstars.github.io/two-dice-site/">
+<link rel="alternate" hreflang="es" href="https://zstars.github.io/two-dice-site/es/">
+<link rel="alternate" hreflang="x-default" href="https://zstars.github.io/two-dice-site/">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Two Dice: 3D Dice Roller">
+<meta property="og:description" content="Tap or shake to roll 1 to 5 realistic 3D dice, with quick rules for five dice games.">
+<meta property="og:image" content="https://zstars.github.io/two-dice-site/img/feature-en.jpg">
+<meta property="og:url" content="https://zstars.github.io/two-dice-site/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Two Dice: 3D Dice Roller","operatingSystem":"Android","applicationCategory":"GameApplication","url":"https://play.google.com/store/apps/details?id=com.lr.twodice","image":"https://zstars.github.io/two-dice-site/img/icon-192.png","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
+</script>
+<style>
+  :root { color-scheme: light dark; --fg: #1f1a17; --muted: #6a5f58; --bg: #fdfaf7; --card: #f4ece5; --accent: #8c4a30; --btn: #1f6b45; --btn-fg: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #ece4de; --muted: #b3a69d; --bg: #17110e; --card: #2a1c16; --accent: #f0b878; --btn: #1f6b45; --btn-fg: #fff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 1.5rem 16px 3rem; }
+  nav { text-align: right; font-size: .9rem; }
+  a { color: var(--accent); }
+  header { display: flex; gap: 1rem; align-items: center; margin: 1.5rem 0 1rem; }
+  header img { width: 80px; height: 80px; border-radius: 18px; flex: none; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0; }
+  h2 { font-size: 1.3rem; margin: 2.2rem 0 .6rem; }
+  h3 { font-size: 1.05rem; margin: 1.4rem 0 .1rem; }
+  .muted { color: var(--muted); }
+  .lead { font-size: 1.1rem; }
+  .play { display: inline-block; background: var(--btn); color: var(--btn-fg); text-decoration: none; font-weight: 600; padding: .7rem 1.2rem; border-radius: 999px; margin: .4rem 0 .2rem; }
+  .shots { display: flex; gap: 12px; overflow-x: auto; padding: 8px 0 12px; margin: 1rem -16px 0; padding-left: 16px; scroll-snap-type: x mandatory; }
+  .shots img { width: 216px; height: 384px; border-radius: 14px; flex: none; scroll-snap-align: start; background: var(--card); }
+  ul { padding-left: 1.2rem; }
+  li { margin: .2rem 0; }
+  .game { background: var(--card); border-radius: 14px; padding: .2rem 1rem .8rem; margin: .8rem 0; }
+  .game .about { color: var(--accent); font-size: .92rem; margin: 0 0 .4rem; }
+  .game p { margin: .3rem 0; }
+  footer { margin-top: 3rem; font-size: .9rem; color: var(--muted); }
+</style>
 </head>
-<body><p><a href="privacy/">Two Dice · Privacy policy</a></p></body>
+<body>
+<main>
+<nav><span>English</span> · <a href="es/" hreflang="es" lang="es">Español</a></nav>
+
+<header>
+  <img src="img/icon-192.png" alt="" width="80" height="80">
+  <div>
+    <h1>Two Dice: 3D Dice Roller</h1>
+    <div class="muted">For Android phones and tablets · Free · No ads</div>
+  </div>
+</header>
+
+<p class="lead">A simple 3D dice roller for board games: two dice, and nothing in the way. Open the app and tap anywhere, swipe or shake your phone to throw them. Need one die, or five? Pick from 1 to 5 in the settings.</p>
+<p><a class="play" href="https://play.google.com/store/apps/details?id=com.lr.twodice">Get it on Google Play</a></p>
+
+<div class="shots" role="list" aria-label="Screenshots">
+  <img role="listitem" src="img/en-1.webp" width="216" height="384" alt="Two dice on a wooden table, total 11">
+  <img role="listitem" src="img/en-2.webp" width="216" height="384" alt="Dice in mid-throw" loading="lazy">
+  <img role="listitem" src="img/en-3.webp" width="216" height="384" alt="Five dice, three of them held" loading="lazy">
+  <img role="listitem" src="img/en-6.webp" width="216" height="384" alt="The dice games guide in the app" loading="lazy">
+  <img role="listitem" src="img/en-4.webp" width="216" height="384" alt="The history of rolls" loading="lazy">
+  <img role="listitem" src="img/en-5.webp" width="216" height="384" alt="The settings" loading="lazy">
+</div>
+
+<h2>Realistic throws</h2>
+<ul>
+  <li>3D dice that bounce, spin and knock into each other on a wooden table</li>
+  <li>Swipe to throw them in that direction</li>
+  <li>Sound and vibration on every hit, each with its own switch</li>
+</ul>
+
+<h2>Made for game night</h2>
+<ul>
+  <li>Play with 1 to 5 dice, for any game with six-sided dice</li>
+  <li>If your game needs it, hold dice between rolls: turn it on in the settings, then tap a die to keep it</li>
+  <li>The total in big numbers, or hidden if you would rather add up yourself</li>
+  <li>A history of your last 200 rolls, with the dice, the total and the time</li>
+  <li>Works in portrait and landscape, on phones and tablets</li>
+  <li>Fair: the numbers come from Android's secure random generator, so every face is equally likely on each die</li>
+</ul>
+
+<h2>Dice games to play with it</h2>
+<ul>
+  <li><strong>One die:</strong> ludo, snakes and ladders, Pig and most family board games</li>
+  <li><strong>Two dice:</strong> backgammon, Mexico (Mia) and board games that move by the total</li>
+  <li><strong>Three dice:</strong> Zanzibar and 421</li>
+  <li><strong>Five dice</strong>, holding the ones you want: poker dice, Generala, Yacht and Ship, Captain and Crew</li>
+</ul>
+
+<h2>Quick rules</h2>
+<p>These five are also in the app, each with a Play button that sets up the dice for it.</p>
+
+<section class="game">
+  <h3>Pig</h3>
+  <p class="about">1 die · 2 or more players</p>
+  <p>On your turn, roll as many times as you like and add up the points, then stop to keep them. Roll a 1 and you lose that turn's points. The first to 100 wins.</p>
+</section>
+<section class="game">
+  <h3>Mia</h3>
+  <p class="about">2 dice · 3 or more players · bluffing</p>
+  <p>Roll so that only you see the screen, then say what you got, or bluff. Read the higher die first: 6 and 4 is 64. Doubles beat that, and 2-1, Mia, beats everything. Each call must beat the last one. The next player believes you and rolls, or calls you a liar: whoever is wrong loses a life.</p>
+</section>
+<section class="game">
+  <h3>Beat That</h3>
+  <p class="about">3 dice · 2 or more players</p>
+  <p>Each player rolls once and puts the three dice in order to make the biggest number: 5, 2 and 6 make 652. The biggest number wins the round. The first to win five rounds wins.</p>
+</section>
+<section class="game">
+  <h3>Ship, Captain and Crew</h3>
+  <p class="about">5 dice · 2 or more players · holding dice</p>
+  <p>You have three rolls a turn. You need a 6 (the ship), then a 5 (the captain), then a 4 (the crew), in that order: tap each one to hold it. Once you have all three, the other two dice are your cargo; use any rolls left to raise it. The highest cargo wins.</p>
+</section>
+<section class="game">
+  <h3>Poker dice</h3>
+  <p class="about">5 dice · 2 or more players · holding dice</p>
+  <p>You have up to three rolls a turn: tap the dice you want to keep before rolling again. The best hand wins: five of a kind, four of a kind, full house, straight, three of a kind, two pairs, one pair.</p>
+</section>
+
+<h2>Light and private</h2>
+<ul>
+  <li>Free, with no ads and no purchases</li>
+  <li>No internet access, no permissions and no account</li>
+  <li>Tiny: well under 1 MB</li>
+</ul>
+<p><a class="play" href="https://play.google.com/store/apps/details?id=com.lr.twodice">Get it on Google Play</a></p>
+
+<footer>
+  <p>A new app, rebuilt from scratch, by the author of the original Two Dice.</p>
+  <p><a href="privacy/">Privacy policy</a> · Contact: <a href="mailto:luis.rodgi@gmail.com">luis.rodgi@gmail.com</a></p>
+  <p>Google Play is a trademark of Google LLC.</p>
+</footer>
+</main>
+</body>
 </html>
